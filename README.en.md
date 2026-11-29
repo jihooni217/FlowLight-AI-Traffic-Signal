@@ -12,6 +12,8 @@
 
 **FastAPI · SSE · Solar Pro 4 · Structured Outputs · Guardrail · Traffic Simulator**
 
+Solo project · Jul–Oct 2026 · planning, prompt and schema design, server and guardrail, simulator, comparison experiments, presentation
+
 [한국어](README.md) · **English**
 
 </div>
