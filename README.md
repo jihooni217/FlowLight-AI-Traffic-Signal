@@ -12,7 +12,7 @@
 
 **FastAPI · SSE · Solar Pro 4 · Structured Outputs · Guardrail · Traffic Simulator**
 
-개인 프로젝트 · 2026.7 ~ 2026.10 · 기획, 프롬프트 · Schema 설계, 서버 · Guardrail, 시뮬레이터, 비교 실험, 발표
+팀 프로젝트(개발 담당) · 2026.7 ~ 2026.10 · 기획, 프롬프트 · Schema 설계, 서버 · Guardrail, 시뮬레이터, 비교 실험, 발표
 
 **한국어** · [English](README.en.md)
 
